@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Insurance Risk Summary AI</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <nav>
+
+        <div class="logo">
+
+            🛡 Insurance AI
+
+        </div>
+
+        <div>
+
+            <a href="#">Home</a>
+            <a href="#">Features</a>
+            <a href="#">About</a>
+
+        </div>
+
+    </nav>
+
+    <section class="hero">
+
+        <h1>Insurance Risk Summary using Generative AI</h1>
+
+        <p>
+            Upload any insurance policy PDF and let AI extract
+            policy details, identify risks, and generate a
+            professional summary within seconds.
+        </p>
+
+    </section>
+
+    <div class="main-card">
+
+        <h2>Upload Insurance Policy</h2>
+
+        <form method="POST" enctype="multipart/form-data">
+
+            <label class="upload-box">
+
+                <input
+                    type="file"
+                    name="insurance_file"
+                    accept=".pdf"
+                    required>
+
+                <div>
+
+                    <h3>📄 Drag & Drop PDF</h3>
+
+                    <p>or Click to Upload</p>
+
+                </div>
+
+            </label>
+
+            <button>
+
+                Generate AI Summary
+
+            </button>
+
+        </form>
+
+    </div>
+
+    {% if summary %}
+
+    <div class="result-card">
+
+        <h2>AI Generated Report</h2>
+
+        <pre>{{summary}}</pre>
+
+    </div>
+
+    {% endif %}
+
+    <section class="features">
+
+        <div class="feature">
+
+            <h3>⚡ Fast Analysis</h3>
+
+            <p>Summarizes insurance policies within seconds.</p>
+
+        </div>
+
+        <div class="feature">
+
+            <h3>🤖 Gemini AI</h3>
+
+            <p>Powered by Google's latest Generative AI model.</p>
+
+        </div>
+
+        <div class="feature">
+
+            <h3>📊 Risk Assessment</h3>
+
+            <p>Automatically detects policy coverage and risks.</p>
+
+        </div>
+
+    </section>
+
+</body>
+
+</html>
